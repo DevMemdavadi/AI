@@ -1,0 +1,14 @@
+✅ What about PUT, PATCH, DELETE?
+
+These are NOT in ListCreateAPIView.
+They are in RetrieveUpdateDestroyAPIView.
+
+
+
+| Class Name                       | Methods Included                    |
+| -------------------------------- | ----------------------------------- |
+| **ListCreateAPIView**            | GET (list), POST (create)           |
+| **RetrieveAPIView**              | GET (single)                        |
+| **UpdateAPIView**                | PUT, PATCH                          |
+| **DestroyAPIView**               | DELETE                              |
+| **RetrieveUpdateDestroyAPIView** | GET (single) + PUT + PATCH + DELETE |
